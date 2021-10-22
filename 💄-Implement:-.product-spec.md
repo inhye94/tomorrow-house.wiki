@@ -4,11 +4,11 @@
 
 ## 💯 해결
 - .button-wrapper의 배경
-  - [ ] padding-bottom 설정
-  - [ ] background-color 설정
+  - `padding-bottom` 설정
+  - `background-color` 설정
 - .button-wrapper의 그라데이션
-  - [ ] .button-wrapper::before 스타일 구현
-  - [ ] background: linear-gradient 사용
+  - **.button-wrapper::before**에 스타일 구현
+  - `background: linear-gradient` 사용
 
 
 ```CSS
