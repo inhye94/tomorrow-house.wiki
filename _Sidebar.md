@@ -4,3 +4,6 @@
 ### Style
 - 💄 [그라데이션 배경](https://github.com/DuetoPark/tomorrow-house/wiki/%EA%B7%B8%EB%9D%BC%EB%8D%B0%EC%9D%B4%EC%85%98-%EB%B0%B0%EA%B2%BD)
 - 💄 [가운데 정렬](https://github.com/DuetoPark/tomorrow-house/wiki/%EA%B0%80%EC%9A%B4%EB%8D%B0-%EC%A0%95%EB%A0%AC)
+
+### Javascript
+- ✨ [특정 클래스명을 포함하는지 확인하는 방법](https://github.com/DuetoPark/tomorrow-house/wiki/%ED%8A%B9%EC%A0%95-%ED%81%B4%EB%9E%98%EC%8A%A4%EB%AA%85%EC%9D%84-%ED%8F%AC%ED%95%A8%ED%95%98%EB%8A%94%EC%A7%80-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
