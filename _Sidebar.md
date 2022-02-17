@@ -9,3 +9,4 @@
 
 ### Javascript
 - ✨ [특정 클래스명을 포함하는지 확인하는 방법](https://github.com/DuetoPark/tomorrow-house/wiki/%ED%8A%B9%EC%A0%95-%ED%81%B4%EB%9E%98%EC%8A%A4%EB%AA%85%EC%9D%84-%ED%8F%AC%ED%95%A8%ED%95%98%EB%8A%94%EC%A7%80-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+- ✨ [tabpanel로 스크롤 이동하기](https://github.com/DuetoPark/tomorrow-house/wiki/tabpanel%EB%A1%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%9D%B4%EB%8F%99%ED%95%98%EA%B8%B0)
