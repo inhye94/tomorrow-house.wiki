@@ -12,3 +12,4 @@
 - ✨ [tabpanel로 스크롤 이동하기](https://github.com/DuetoPark/tomorrow-house/wiki/tabpanel%EB%A1%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%9D%B4%EB%8F%99%ED%95%98%EA%B8%B0)
 - ✨ [addEventListener](https://github.com/DuetoPark/tomorrow-house/wiki/addEventListener)
 - ✨ [모달의 바깥을 선택해서 닫기](https://github.com/DuetoPark/tomorrow-house/wiki/%EB%AA%A8%EB%8B%AC%EC%9D%98-%EB%B0%94%EA%B9%A5%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%B4%EC%84%9C-%EB%8B%AB%EA%B8%B0)
+- ✨ [.product-tab Event Issue](https://github.com/DuetoPark/tomorrow-house/wiki/.product-tab-Event-Issue)
