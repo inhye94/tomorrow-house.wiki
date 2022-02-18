@@ -13,3 +13,4 @@
 - ✨ [addEventListener](https://github.com/DuetoPark/tomorrow-house/wiki/addEventListener)
 - ✨ [모달의 바깥을 선택해서 닫기](https://github.com/DuetoPark/tomorrow-house/wiki/%EB%AA%A8%EB%8B%AC%EC%9D%98-%EB%B0%94%EA%B9%A5%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%B4%EC%84%9C-%EB%8B%AB%EA%B8%B0)
 - ✨ [.product-tab Event Issue](https://github.com/DuetoPark/tomorrow-house/wiki/.product-tab-Event-Issue)
+- ✨ [Resize, Scroll간헐적 실행](https://github.com/DuetoPark/tomorrow-house/wiki/Resize,-Scroll-%EA%B0%84%ED%97%90%EC%A0%81-%EC%8B%A4%ED%96%89)
